@@ -26,6 +26,7 @@ def test_the_about_section(page):
         "Hyprlab": "https://hyprlab.co",
         f"What's new in {__version__}": f"{repo}/releases",
         "Source code": repo,
+        "Report an issue": f"{repo}/issues",
     }.items():
         link = pane.get_by_role("link", name=name, exact=True)
         expect(link).to_have_attribute("href", href)

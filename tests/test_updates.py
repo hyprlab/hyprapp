@@ -63,7 +63,7 @@ def test_which_release_is_newer(current, tags, newer):
 def test_the_releases_page(app, source, releases):
     app.config["SOURCE_URL"] = source
     with app.app_context():
-        assert updates.releases_url() == releases
+        assert updates.repo_page("releases") == releases
 
 
 def test_checking(client, csrf, admin, github):
@@ -86,7 +86,8 @@ def test_about_without_a_github_repository(app, client, csrf, admin, github):
     asked = github(["v999.0.0"])
     app.config["SOURCE_URL"] = "https://git.example.com/o/r"
     html = client.get("/").data.decode()
-    assert "Source code" in html and "What's new in" not in html and "update-check" not in html
+    assert "Source code" in html and "What's new in" not in html
+    assert "Report an issue" not in html and "update-check" not in html
     assert client.get("/admin/updates").status_code == 404
     app.config["SOURCE_URL"] = ""
     assert "Source code" not in client.get("/").data.decode()

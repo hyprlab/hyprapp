@@ -80,7 +80,7 @@ Long-form text uses `.prose` at 16.5px and 1.72.
 | `.sheet`, `.sheet-bar`, `.sheet-article`, `.prose` | The full-height detail view |
 | `.palette` and its parts | The Ctrl/Cmd+K search |
 | `.toast`, `.toast--error`, `.toast-action` | Confirmations under the topbar, with an optional action such as Undo: a dark pill in the light theme, a raised charcoal one with the action in the accent in the dark, and a red one for an error in each |
-| `.about`, `.about-updates`, `.about-links` | The About section: one left-aligned column of the mark, name, version, license and credit, the update check (admins only), and links to the release notes and the source |
+| `.about`, `.about-updates`, `.about-links` | The About section: one left-aligned column of the mark, name, version, license and credit, the update check (admins only), and links to the release notes, the source and the issues |
 | `.auth-card`, `.auth-mark`, `.flash`, `.wizard`, `.wiz-*`, `.error-code` | Sign-in, setup and error pages |
 | `.ptr` | Pull to refresh on touch devices |
 

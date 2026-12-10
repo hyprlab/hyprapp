@@ -1,8 +1,9 @@
-"""Releases on GitHub: the link to their notes, and whether one is newer.
+"""The app on GitHub: links to its releases and issues, and whether a release
+is newer.
 
 GitHub is asked only when an admin presses Check for updates in Settings >
 About, never in the background. The repository is the one SOURCE_URL names;
-with none, or one that isn't on GitHub, About shows neither.
+with none, or one that isn't on GitHub, About shows none of this.
 """
 
 import re
@@ -25,11 +26,12 @@ def _repo() -> str | None:
     return match.group(1) if match else None
 
 
-def releases_url() -> str | None:
-    """The list rather than one version's page, which is missing for a version
-    not released yet and for a beta once the next one replaces it."""
+def repo_page(page: str) -> str | None:
+    """The repository's "releases" or "issues" page. Releases are linked as the
+    list rather than one version's page, which is missing for a version not
+    released yet and for a beta once the next one replaces it."""
     repo = _repo()
-    return f"https://github.com/{repo}/releases" if repo else None
+    return f"https://github.com/{repo}/{page}" if repo else None
 
 
 def _rank(version: str) -> tuple | None:

@@ -23,7 +23,7 @@ hyprapp/
   account.py       a person's own preferences and password
   admin.py         instance settings, registration and users
   turnstile.py     Cloudflare Turnstile: its keys, the challenge check, its admin routes
-  updates.py       the release notes link and the check for a newer release, on GitHub
+  updates.py       the release notes and issues links and the check for a newer release, on GitHub
   health.py        /healthz
   cli.py           flask commands: create-user, reset-password, backup, turnstile
   worker.py        the periodic work and the thread that runs it

@@ -15,6 +15,7 @@ All notable changes to Hyprapp are documented here. The format follows
   only after a challenge rendered with them passes, so a wrong key can't lock
   anyone out of sign-in, and `flask turnstile off` turns it off from the
   server. The TURNSTILE_* variables still work as a fresh-install default
+- Report an issue, in Settings > About, opens the app's issues page on GitHub
 - Admins can check GitHub for a newer release in Settings > About. The app
   never checks by itself
 

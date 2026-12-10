@@ -53,7 +53,7 @@ they are part of what gets copied.
 | `<pkg>/models.py` | Replace `Item` with the app's own model (see "The worked example" below) |
 | `<pkg>/worker.py` | `_work()`, the periodic work, or delete the worker and set `WORKER_MINUTES=0` |
 | `tests/browser/baselines/` | Written by the first `tools/check.sh`; look at them and commit them |
-| `<pkg>/config.py`, `SOURCE_URL` | The repository the About section links to for the source, the release notes and the update check (already `hyprlab/<pkg>`) |
+| `<pkg>/config.py`, `SOURCE_URL` | The repository the About section links to for the source, the release notes, the issues and the update check (already `hyprlab/<pkg>`) |
 | `docs/` | Written generically; adjust as the app takes shape |
 
 ## What to keep
@@ -73,8 +73,8 @@ The parts that are the same in every app and not worth rebuilding:
   theme switch, the dialog handling in `dialogs.js` and `restore.js` (the
   backdrop-click detection is subtle and was hard won), settings, menus, the
   palette, paging and pull to refresh.
-- **`updates.py`**: the About section's link to the release notes on GitHub, and
-  its check for a newer release.
+- **`updates.py`**: the About section's links to the release notes and issues on
+  GitHub, and its check for a newer release.
 - **`tools/`, `tests/`, `.github/`, `.claude/`**, the checks and their budgets
   in `pyproject.toml`, and every doc in `docs/` except this one.
 
