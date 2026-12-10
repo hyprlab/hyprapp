@@ -31,7 +31,7 @@ Everything is optional. Put values in a `.env` file next to
 | --- | --- | --- |
 | `IMAGE_TAG` | `latest` | The image to run: `latest` for stable, `beta`, or a version to pin |
 | `APP_NAME` | `Hyprapp` | What the app calls itself |
-| `APP_TAGLINE` | `A self-hosted Flask app.` | The line under the name on the sign-in page and in About |
+| `APP_TAGLINE` | `A self-hosted Flask app.` | The line under the name on the sign-in page |
 | `SECRET_KEY` | generated | Signs sessions. If unset, one is generated and kept in the volume |
 | `SESSION_COOKIE_SECURE` | `0` | Set to `1` when the app is served over HTTPS |
 | `TRUST_PROXY` | `0` | How many reverse proxies are in front; see below |

@@ -141,9 +141,7 @@
 /* ————— About section ————— */
 .about { display: flex; flex-direction: column; gap: 6px; }
 .about-name { margin-top: 8px; font-size: 18px; font-weight: 800; letter-spacing: -0.03em; }
-.about-tagline { margin-top: 8px; font-size: 14px; }
 .about-updates { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 14px; font-size: 14px; color: var(--muted); }
-.about-updates .setting-label { margin-bottom: 0; }
 .about-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .about .btn { padding: 7px 12px; font-size: 13px; color: var(--ink); }
 

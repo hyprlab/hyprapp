@@ -20,7 +20,6 @@ def test_the_about_section(page):
     pane = about(page)
     expect(pane.locator(".about-name")).to_have_text("Hyprapp")
     expect(pane.locator(".about-version")).to_have_text(f"Version {__version__}")
-    expect(pane.locator(".about-tagline")).to_have_text("A self-hosted Flask app.")
     repo = "https://github.com/hyprlab/hyprapp"
     for name, href in {
         "GNU AGPL-3.0": "https://www.gnu.org/licenses/agpl-3.0.html",
