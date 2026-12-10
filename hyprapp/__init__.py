@@ -24,6 +24,7 @@ from . import (
     setup,
     templating,
     turnstile,
+    updates,
     worker,
 )
 from .config import Config
@@ -36,7 +37,7 @@ __version__ = "1.0.0"
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
-BLUEPRINTS = (auth.bp, main.bp, setup.bp, account.bp, admin.bp, turnstile.bp, health.bp)
+BLUEPRINTS = (auth.bp, main.bp, setup.bp, account.bp, admin.bp, turnstile.bp, updates.bp, health.bp)
 
 
 def create_app(config_class=Config) -> Flask:

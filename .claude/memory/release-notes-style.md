@@ -51,5 +51,5 @@ legible.
 
 **How to apply:** `tools/release-notes.sh` prints the headings and the link;
 rewrite its lines into this form in the notes file before `gh release create`
-([[ship-flow]], [[prose-style]]). The CHANGELOG itself (rendered in About)
-keeps its full sentences.
+([[ship-flow]], [[prose-style]]). The CHANGELOG itself keeps its
+full sentences. Settings > About links to these notes.

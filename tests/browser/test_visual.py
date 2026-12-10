@@ -2,7 +2,7 @@
 desktop and a phone, in light and dark. See visual.py for the comparison.
 
 The data is fixed, dates included, so the pages look the same on every run.
-Masked: the version and the changelog, which change with each release, and
+Masked: the version and the links that name it, which change with each release, and
 any paragraph with <code> in it, which is drawn in the system's monospace
 font and so differs from machine to machine.
 """
@@ -20,7 +20,7 @@ from .visual import compare
 # but not 560, so a media query applied out of order shows up here.
 TABLET = {"width": 820, "height": 1000}
 SMALL = {"width": 640, "height": 900}
-MASKS = [".settings-nav-version", ".about-version", ".release-list", "p:has(code)"]
+MASKS = [".settings-nav-version", ".about-version", ".about-links", "p:has(code)"]
 SECTIONS = ["appearance", "account", "admin", "security", "about"]
 RECORDS = [
     ("Plan the garden", "Seeds, soil and a fence before the first frost.", {"pinned": True}),

@@ -29,9 +29,10 @@ docs/RELEASING.md; the `ship-beta` and `ship-stable` skills walk it.
 7. Reply to and close fixed issues ([[issue-replies]]).
 
 **CHANGELOG.md is the single record** (Jason's Hyprfeed decision, 2026-08-08:
-do NOT reintroduce a RELEASE_NOTES.md). The About section renders it via
-`about_docs.py`. From Hylki: **every release, patches included, gets a
-section**; a skipped one is a gap users see in the app.
+do NOT reintroduce a RELEASE_NOTES.md). The About section links to the
+release notes on GitHub and no longer renders the changelog (Jason,
+2026-12-10). From Hylki: **every release, patches included, gets a section**;
+the notes are drafted from it.
 
 **Why:** these steps are what Hyprfeed and Hylki settled on; the scripts exist
 because hand-typed commit messages and pin lines broke Hylki ships repeatedly.

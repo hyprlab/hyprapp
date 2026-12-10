@@ -52,7 +52,8 @@ def from_environment() -> type:
     class Config:
         APP_NAME = os.environ.get("APP_NAME", "Hyprapp")
         APP_TAGLINE = os.environ.get("APP_TAGLINE", "A self-hosted Flask app.")
-        # Where the About section's Source link points. Empty hides the link.
+        # The repository About links to, for the source and, on GitHub, the
+        # release notes and the update check. Empty hides them.
         SOURCE_URL = os.environ.get("SOURCE_URL", "https://github.com/hyprlab/hyprapp")
 
         SECRET_KEY = _secret_key(data_dir)

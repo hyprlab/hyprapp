@@ -23,10 +23,10 @@ hyprapp/
   account.py       a person's own preferences and password
   admin.py         instance settings, registration and users
   turnstile.py     Cloudflare Turnstile: its keys, the challenge check, its admin routes
+  updates.py       the release notes link and the check for a newer release, on GitHub
   health.py        /healthz
   cli.py           flask commands: create-user, reset-password, backup, turnstile
   worker.py        the periodic work and the thread that runs it
-  about_docs.py    parses CHANGELOG.md for the About section
   sanitize.py      allowlist HTML sanitizer, stdlib only
   static/css/      tokens, base, layout, records, overlays, settings, pages
   static/js/       one module per feature, app.js imports them
@@ -58,7 +58,7 @@ insides.
 
 | A change | Goes in |
 | --- | --- |
-| A route | The blueprint for its concern: `main.py` (the home page and the worked example), `account.py`, `admin.py`, `auth.py`, `setup.py`, `turnstile.py`, `health.py`. A new blueprint joins `BLUEPRINTS` in `__init__.py`; a new route, `tests/snapshots/routes.txt` |
+| A route | The blueprint for its concern: `main.py` (the home page and the worked example), `account.py`, `admin.py`, `auth.py`, `setup.py`, `turnstile.py`, `updates.py`, `health.py`. A new blueprint joins `BLUEPRINTS` in `__init__.py`; a new route, `tests/snapshots/routes.txt` |
 | A model or a column | `models.py`; a column on an existing table also needs a migration step |
 | A migration step | The end of `migrate()` in `migrations.py`, inside its `fmt: off` fence |
 | A validation rule or refusal | `validation.py` when more than one route checks it; the route's module otherwise |
@@ -132,9 +132,10 @@ the wrong one.
 **The first account is the admin.** No seeded account, no default password.
 While the instance has no users every request goes to `/setup`.
 
-**The changelog is the single record.** The About section renders `CHANGELOG.md`,
-so one file is updated per release and the app shows exactly what the
-repository says.
+**The changelog is the single record.** A release's notes on GitHub are drafted
+from its section of `CHANGELOG.md`, and the About section links to them, so the
+app carries no copy. GitHub is asked for a newer release only when an admin
+presses Check for updates.
 
 ## A request
 

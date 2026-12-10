@@ -223,7 +223,7 @@ def open_record(page, title):
     playwright_api.expect(page.locator("#sheet-title")).to_have_text(title)
 
 
-# Short enough that the About pane overflows whatever an app's changelog holds.
+# Short enough that the Admin pane overflows.
 SHORT = {"width": 1280, "height": 420}
 
 

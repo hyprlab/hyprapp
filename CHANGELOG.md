@@ -15,8 +15,13 @@ All notable changes to Hyprapp are documented here. The format follows
   only after a challenge rendered with them passes, so a wrong key can't lock
   anyone out of sign-in, and `flask turnstile off` turns it off from the
   server. The TURNSTILE_* variables still work as a fresh-install default
+- Admins can check GitHub for a newer release in Settings > About. The app
+  never checks by itself
 
 ### Changed
+- Settings > About is a single plain column: the version, the license, links
+  to hyprlab.co and the source, and a link to the release notes on GitHub in
+  place of the changelog and the list of technologies
 - New and edited records are written in a full-height panel that slides in
   from the right, with the list still in view beside it
 - The light and dark switch is in the sidebar's footer, beside Settings,

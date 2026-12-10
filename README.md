@@ -27,8 +27,8 @@
 - **Operations**: gunicorn, SQLite in WAL mode, guarded migrations, a
   background worker, `/healthz`, and `flask` commands for users and backups
 - **The release machinery**: strict SemVer read from Conventional Commits, beta
-  and stable channels, the changelog shown in the About section, commit hooks that
-  keep AI attribution out of the history, and a documentation checker
+  and stable channels, release notes linked from the About section, commit hooks
+  that keep AI attribution out of the history, and a documentation checker
 - **Checks that keep the code's shape**: ruff, budgets for the size of files and
   functions, a duplicate finder, a coverage floor, and a browser suite with a
   visual comparison, run by one command (`tools/check.sh`), the commit hook and CI

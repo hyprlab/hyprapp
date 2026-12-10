@@ -54,11 +54,11 @@ def test_the_globals_every_template_reads(app):
         out = render_template_string(
             "{{ app_name }}|{{ app_tagline }}|{{ app_version }}|{{ app_package }}|{{ source_url }}|"
             "{{ allow_registration }}|{{ turnstile_site_key }}|{{ csrf_token()|length }}|"
-            "{{ app_changelog()[0].version }}"
+            "{{ releases_url }}"
         )
     assert out == (
         f"Hyprapp|A self-hosted Flask app.|{hyprapp.__version__}|hyprapp|"
-        f"https://github.com/hyprlab/hyprapp|True||32|{hyprapp.__version__}"
+        f"https://github.com/hyprlab/hyprapp|True||32|https://github.com/hyprlab/hyprapp/releases"
     )
 
 

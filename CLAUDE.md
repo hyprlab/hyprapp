@@ -108,7 +108,7 @@ the table in [docs/README.md](docs/README.md). After touching any `.md`, run
 
 Every user-visible change adds a line under `## Unreleased` in `CHANGELOG.md`,
 written from the user's side. Every release, patches included, gets a section;
-the About section renders it.
+its notes on GitHub, which the About section links to, are drafted from it.
 
 Prose everywhere: factual, plain, no marketing, no emoji. American spelling in
 anything the app shows.
@@ -129,7 +129,7 @@ which every clone has; change both together.
 
 | A change | Goes in |
 | --- | --- |
-| A route | The blueprint for its concern: `main.py` (the home page and the worked example), `account.py`, `admin.py`, `auth.py`, `setup.py`, `turnstile.py`, `health.py`. A new blueprint joins `BLUEPRINTS` in `__init__.py`; a new route, `tests/snapshots/routes.txt` |
+| A route | The blueprint for its concern: `main.py` (the home page and the worked example), `account.py`, `admin.py`, `auth.py`, `setup.py`, `turnstile.py`, `updates.py`, `health.py`. A new blueprint joins `BLUEPRINTS` in `__init__.py`; a new route, `tests/snapshots/routes.txt` |
 | A model or a column | `models.py`; a column on an existing table also needs a migration step |
 | A migration step | The end of `migrate()` in `migrations.py`, inside its `fmt: off` fence |
 | A validation rule or refusal | `validation.py` when more than one route checks it; the route's module otherwise |

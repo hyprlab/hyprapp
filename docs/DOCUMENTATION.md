@@ -103,6 +103,10 @@ client forge its address. With HTTPS at the proxy, also set
 docker compose pull && docker compose up -d
 ```
 
+In Settings > About, an admin can check GitHub for a newer release and anyone
+can open the release notes. A beta is compared with betas and stable releases,
+a stable version with stable ones only. The app never checks by itself.
+
 Migrations run by themselves at startup. A MAJOR version (`2.0.0`) means an
 existing install needs something done by hand; the changelog says what.
 

@@ -177,13 +177,6 @@ def test_security_headers(client):
     assert resp.headers["Cache-Control"] == "no-store"
 
 
-def test_changelog_renders_in_the_about_tab(client, csrf, admin):
-    from hyprapp import __version__
-
-    body = client.get("/").data.decode()
-    assert "Changelog" in body and __version__ in body
-
-
 def test_admin_tab_shows_instance_counts(client, csrf, admin):
     """A dict key named like a dict method ("items") renders as the method in
     Jinja; the stats must come out as numbers."""
