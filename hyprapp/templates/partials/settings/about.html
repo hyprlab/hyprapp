@@ -8,17 +8,19 @@
 
         {% if releases_url and current_user.is_admin %}
         <div class="about-updates">
-          <p id="update-status" role="status">Compares this version with the releases on GitHub.</p>
+          <div class="about-row">
+            <button class="btn btn--ghost" type="button" id="update-check" data-app="{{ app_name }}">
+              <span class="btn-label">Check for updates</span>
+              <span class="btn-busy" hidden>Checking…</span>
+            </button>
+            <p id="update-status" role="status"></p>
+          </div>
           <p class="hint" id="update-how" hidden>On the server, run <code>docker compose pull &amp;&amp; docker compose up -d</code>.</p>
-          <button class="btn btn--ghost" type="button" id="update-check" data-app="{{ app_name }}">
-            <span class="btn-label">Check for updates</span>
-            <span class="btn-busy" hidden>Checking…</span>
-          </button>
         </div>
         {% endif %}
 
         {% if source_url %}
-        <div class="about-links">
+        <div class="about-row about-links">
           {% if releases_url %}<a class="btn btn--ghost" href="{{ releases_url }}" target="_blank" rel="noopener">What's new in {{ app_version }}</a>{% endif %}
           <a class="btn btn--ghost" href="{{ source_url }}" target="_blank" rel="noopener">Source code</a>
         </div>

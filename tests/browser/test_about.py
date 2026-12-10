@@ -47,10 +47,13 @@ def test_checking_for_updates(page, status, body, says, how):
     )
     pane = about(page)
     button = pane.get_by_role("button", name="Check for updates")
+    expect(pane.locator("#update-status")).to_be_empty()
+    before = button.bounding_box()
     button.click()
     expect(pane.locator("#update-status")).to_have_text(says)
     expect(pane.locator("#update-how")).to_be_visible(visible=how)
     expect(button).to_be_enabled()
+    assert button.bounding_box() == before
 
 
 def test_only_admins_check_for_updates(new_page, api, server):

@@ -141,8 +141,11 @@
 /* ————— About section ————— */
 .about { display: flex; flex-direction: column; gap: 6px; }
 .about-name { margin-top: 8px; font-size: 18px; font-weight: 800; letter-spacing: -0.03em; }
-.about-updates { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 14px; font-size: 14px; color: var(--muted); }
-.about-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+/* The check's answer comes beside its button, so the button never moves. */
+.about-updates { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; font-size: 14px; color: var(--muted); }
+.about-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+#update-status { margin-left: 4px; }
+.about-links { margin-top: 14px; }
 .about .btn { padding: 7px 12px; font-size: 13px; color: var(--ink); }
 
 @media (max-width: 560px) {
