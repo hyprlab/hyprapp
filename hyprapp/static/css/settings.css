@@ -109,8 +109,7 @@
 .manage-item:last-child { border-bottom: 0; }
 .manage-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .manage-title { font-size: 14px; font-weight: 620; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.manage-sub { font-size: 12px; color: var(--faint); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.manage-item .avatar { width: 30px; height: 30px; font-size: 13px; }
+.manage-item .avatar { width: 30px; height: 30px; border-radius: 50%; font-size: 13px; }
 
 /* Security: Turnstile */
 .ts-status { display: flex; align-items: center; gap: 10px; margin: 14px 0 18px; }

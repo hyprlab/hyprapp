@@ -21,6 +21,8 @@ All notable changes to Hyprapp are documented here. The format follows
   from the right, with the list still in view beside it
 - The light and dark switch is in the sidebar's footer, beside Settings,
   instead of the top bar
+- The account at the foot of the sidebar is a rounded card, with a larger,
+  square avatar and the name over the email
 - The chosen row in the sidebar and in Settings is a rounded grey pill with
   a short accent bar halfway between it and the window's edge, instead of a
   bar along its edge
