@@ -31,14 +31,16 @@ All notable changes to Hyprapp are documented here. The format follows
 - The chosen row in the sidebar and in Settings is a rounded grey pill with
   a short accent bar halfway between it and the window's edge, instead of a
   bar along its edge
-- The accent is blue in both themes instead of yellow: buttons, checkboxes,
-  chosen options, markers, focus outlines, the logo and the browser tab's icon
+- The light theme's accent is navy instead of yellow, for contrast: buttons,
+  checkboxes, chosen options, markers, focus outlines and the logo. The dark
+  theme keeps the yellow
 - Backgrounds, borders and text are neutral greys in both themes, without
   the yellow tint of the light theme or the blue of the dark
 - The dark theme is lighter: charcoal backgrounds instead of near-black, with
   brighter borders and secondary text, so it is easier to read
 - In the dark theme, messages such as Deleted with Undo are a dark pill with
-  light text, and errors a dark red one, instead of a light pill
+  light text, and errors a dark red one, instead of a light pill the yellow
+  Undo was hard to read on
 - In the light theme, the chosen row in the sidebar, settings and search is a
   darker grey instead of yellow, marked by a bar in the accent
 - The chosen option of a segmented control, such as the default view, is shown
