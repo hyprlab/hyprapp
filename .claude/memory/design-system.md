@@ -1,6 +1,6 @@
 ---
 name: design-system
-description: "The Hyprlab Flask UI (from Hyprfeed's 'electric editorial'): Inter only, embedded; one accent (navy #373C5F light / volt yellow #F7DF1E dark by default) spent only on the mark, new markers and active states; sidebar shell; two-pane settings window (rail + section, list-then-section on phones); no frontend framework. Reuse components from docs/DESIGN.md"
+description: "The Hyprlab Flask UI (from Hyprfeed's 'electric editorial'): Inter only, embedded; one accent (blue #005BFF in both themes by default) spent only on the mark, new markers and active states; sidebar shell; two-pane settings window (rail + section, list-then-section on phones); no frontend framework. Reuse components from docs/DESIGN.md"
 metadata:
   type: project
 ---
@@ -15,7 +15,7 @@ Decisions to preserve when editing:
   requests (Turnstile is the one exception, when enabled).
 - **One accent, spent sparingly:** the brand mark, new-item markers, and
   active states. Rebrand by changing `--accent`, `--accent-ink`,
-  `--accent-glow` and `--wash` in both themes (`static/css/tokens.css`) and
+  `--accent-glow`, and `--wash` per theme (`static/css/tokens.css`), and
   the mark in `partials/mark.html` + `static/img/logo.svg`.
 - Light and dark via `data-theme` on `<html>`, resolved by an inline `<head>`
   script before first paint; the preference is a column on the user.

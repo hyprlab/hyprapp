@@ -49,7 +49,7 @@ they are part of what gets copied.
 | --- | --- |
 | `README.md` | Fill in the skeleton. It is the front door and has a 200-line ceiling. |
 | `<pkg>/static/img/logo.svg` and `templates/partials/mark.html` | The brand mark, in both places, with the same path |
-| `<pkg>/static/css/tokens.css` | `--accent`, `--accent-ink`, `--accent-glow` and `--wash`, in both themes, if the app gets its own color |
+| `<pkg>/static/css/tokens.css` | `--accent`, `--accent-ink` and `--accent-glow`, and `--wash` in both themes, if the app gets its own color |
 | `<pkg>/models.py` | Replace `Item` with the app's own model (see "The worked example" below) |
 | `<pkg>/worker.py` | `_work()`, the periodic work, or delete the worker and set `WORKER_MINUTES=0` |
 | `tests/browser/baselines/` | Written by the first `tools/check.sh`; look at them and commit them |
