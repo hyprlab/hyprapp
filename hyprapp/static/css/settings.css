@@ -17,7 +17,8 @@
 .settings-nav {
   display: flex; flex-direction: column; min-height: 0;
   background: var(--panel); border-right: 1px solid var(--line);
-  padding: 18px 12px 12px;
+  --gutter: 12px;
+  padding: 18px var(--gutter) 12px;
 }
 .settings-nav-head { display: flex; align-items: center; justify-content: space-between; flex: none; padding: 0 4px 12px 10px; }
 .settings-nav-title { font-size: 17px; font-weight: 750; letter-spacing: -0.02em; }

@@ -33,7 +33,7 @@ Set on `:root` and per theme on `html[data-theme="light"|"dark"]`.
 
 | Token | Use |
 | --- | --- |
-| `--accent`, `--accent-ink`, `--accent-glow` | The brand color, text on it, and its glow. The only brand values in the file. |
+| `--accent`, `--accent-ink`, `--accent-glow` | The brand color, text on it, and its glow: navy with white text in the light theme, yellow with near-black text in the dark. With `--wash`, the only brand values in the file. |
 | `--bg`, `--panel`, `--surface`, `--field` | The four surface levels |
 | `--ink`, `--muted`, `--faint` | Text: primary, secondary, tertiary. Each reads at 4.5:1 or better (WCAG AA) on every surface in both themes; a new shade must too |
 | `--line`, `--line-strong` | Rules and borders |
@@ -45,8 +45,8 @@ Set on `:root` and per theme on `html[data-theme="light"|"dark"]`.
 | `--shadow-1`, `--shadow-2` | Resting and raised |
 | `--sidebar-w`, `--topbar-h` | Shell dimensions |
 
-To rebrand, change the accent tokens in `tokens.css`, in both themes (the dark
-theme uses a slightly different accent for contrast): `--accent`,
+To rebrand, change the accent tokens in `tokens.css`, in both themes (each has
+its own accent, for contrast against its surfaces): `--accent`,
 `--accent-ink`, `--accent-glow`, and `--wash`, which is the accent at low
 opacity. Then redraw the mark.
 
@@ -68,7 +68,7 @@ Long-form text uses `.prose` at 16.5px and 1.72.
 | `.theme-picker`, `.theme-chip` | Chip-style radio group |
 | `.chip`, `.chip--muted`, `.count`, `.count--accent`, `.title-chip` | Small labels and counters |
 | `.shell`, `.sidebar`, `.sidebar-head/-scroll/-foot` | The layout. The head and foot stay pinned; only the middle scrolls. |
-| `.navitem`, `.sidebar-label`, `.sidelist`, `.sideitem` | Sidebar rows. `.is-active` adds the `--selected` pill and a short rounded accent bar against its left edge, outside it. |
+| `.navitem`, `.sidebar-label`, `.sidelist`, `.sideitem` | Sidebar rows. `.is-active` adds the `--selected` pill and a short rounded accent bar outside it, halfway to the edge of the sidebar (`--gutter`). |
 | `.topbar`, `.context-title`, `.topbar-actions` | The sticky, blurred bar over the content |
 | `.searchpill`, `.viewswitch`, `.menu`/`.menubtn`/`.menupop`/`.menuopt` | Topbar controls |
 | `.card`, `.row`, `.kicker`, `.new-dot`, `.pinbtn`, `.is-done` | Records as cards or list rows |
@@ -78,7 +78,7 @@ Long-form text uses `.prose` at 16.5px and 1.72.
 | `.slideout`, `.field--grow` | The record form: a full-height panel down the right edge, over the topbar, 40% of the window (the full width on phones), whose notes take the height left. Its dialog carries `data-exit` for the exit animation. |
 | `.sheet`, `.sheet-bar`, `.sheet-article`, `.prose` | The full-height detail view |
 | `.palette` and its parts | The Ctrl/Cmd+K search |
-| `.toast`, `.toast--error`, `.toast-action` | Confirmations under the topbar, with an optional action such as Undo in the accent: a dark pill in the light theme, a raised charcoal one in the dark, and a red one for an error in each |
+| `.toast`, `.toast--error`, `.toast-action` | Confirmations under the topbar, with an optional action such as Undo: a dark pill in the light theme, a raised charcoal one with the action in the accent in the dark, and a red one for an error in each |
 | `.about-hero`, `.tech-stack`, `.release-list` | The About section |
 | `.auth-card`, `.auth-mark`, `.flash`, `.wizard`, `.wiz-*`, `.error-code` | Sign-in, setup and error pages |
 | `.ptr` | Pull to refresh on touch devices |

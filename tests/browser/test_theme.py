@@ -104,3 +104,18 @@ def test_the_switch_flips_and_remembers(page, api):
     page.wait_for_timeout(300)
     page.reload()
     assert theme(page) == ["light", "light"]
+
+
+def test_the_accent_bar_is_centered_beside_the_chosen_row(page):
+    """4px wide, halfway between the pill and the edge of what holds it."""
+    gaps = """([row, holder]) => {
+      const pill = document.querySelector(row), bar = getComputedStyle(pill, "::before");
+      const box = document.querySelector(holder).getBoundingClientRect();
+      const pillLeft = pill.getBoundingClientRect().left, left = pillLeft + parseFloat(bar.left);
+      const width = parseFloat(bar.width);
+      return [left - box.left, width, pillLeft - left - width];
+    }"""
+    assert page.evaluate(gaps, [".navitem.is-active", ".sidebar"]) == [5, 4, 5]
+    page.get_by_role("button", name="Settings").click()
+    page.wait_for_timeout(400)
+    assert page.evaluate(gaps, [".settings-navitem.is-active", ".settings-nav"]) == [4, 4, 4]

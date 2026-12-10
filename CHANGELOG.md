@@ -22,7 +22,11 @@ All notable changes to Hyprapp are documented here. The format follows
 - The light and dark switch is in the sidebar's footer, beside Settings,
   instead of the top bar
 - The chosen row in the sidebar and in Settings is a rounded grey pill with
-  a short yellow bar against its left side, instead of a bar along its edge
+  a short accent bar halfway between it and the window's edge, instead of a
+  bar along its edge
+- The light theme's accent is navy instead of yellow, for contrast: buttons,
+  checkboxes, chosen options, markers, focus outlines and the logo. The dark
+  theme keeps the yellow
 - Backgrounds, borders and text are neutral greys in both themes, without
   the yellow tint of the light theme or the blue of the dark
 - The dark theme is lighter: charcoal backgrounds instead of near-black, with
@@ -31,9 +35,9 @@ All notable changes to Hyprapp are documented here. The format follows
   light text, and errors a dark red one, instead of a light pill the yellow
   Undo was hard to read on
 - In the light theme, the chosen row in the sidebar, settings and search is a
-  darker grey instead of yellow, keeping its yellow edge
+  darker grey instead of yellow, marked by a bar in the accent
 - The chosen option of a segmented control, such as the default view, is shown
-  in the yellow accent
+  in the accent color
 - Secondary text and the red of errors have more contrast, meeting WCAG AA
   in both themes; the fields for adding a user and the search box have
   labels a screen reader can read
