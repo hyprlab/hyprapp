@@ -34,7 +34,7 @@ Set on `:root` and per theme on `html[data-theme="light"|"dark"]`.
 
 | Token | Use |
 | --- | --- |
-| `--accent`, `--accent-ink`, `--accent-glow` | The brand color, text on it, and its glow: navy with white text in the light theme, yellow with near-black text in the dark. With `--wash`, the only brand values in the file. |
+| `--accent`, `--accent-ink`, `--accent-glow` | The brand color, text on it, and its glow: slate with white text in the light theme, yellow with near-black text in the dark. With `--wash`, the only brand values in the file. |
 | `--bg`, `--panel`, `--surface`, `--field` | The four surface levels |
 | `--ink`, `--muted`, `--faint` | Text: primary, secondary, tertiary. Each reads at 4.5:1 or better (WCAG AA) on every surface in both themes; a new shade must too |
 | `--line`, `--line-strong` | Rules and borders |

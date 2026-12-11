@@ -44,10 +44,10 @@
 
 html[data-theme="light"] {
   color-scheme: light;
-  /* Navy, not the dark theme's yellow, which is too pale to read on white. */
-  --accent: #373C5F;
+  /* Slate, not the dark theme's yellow, which is too pale to read on white. */
+  --accent: #555577;
   --accent-ink: #FFFFFF;        /* text on the accent */
-  --accent-glow: rgb(55 60 95 / .35);
+  --accent-glow: rgb(85 85 119 / .35);
   --bg: #F6F6F6;
   --panel: #EFEFEF;
   --surface: #FFFFFF;
@@ -57,7 +57,7 @@ html[data-theme="light"] {
   --faint: #616161;
   --line: #E4E4E4;
   --line-strong: #D4D4D4;
-  --wash: rgb(55 60 95 / .10);
+  --wash: rgb(85 85 119 / .10);
   /* The chosen row (sidebar, settings, search) and a row under the pointer:
      grey a step darker than the panel, the accent bar alone marking it. */
   --selected: #E2E2E2;

@@ -32,7 +32,7 @@ All notable changes to Hyprapp are documented here. The format follows
 - The chosen row in the sidebar and in Settings is a rounded grey pill with
   a short accent bar halfway between it and the window's edge, instead of a
   bar along its edge
-- The light theme's accent is navy instead of yellow, for contrast: buttons,
+- The light theme's accent is slate instead of yellow, for contrast: buttons,
   checkboxes, chosen options, markers, focus outlines and the logo. The dark
   theme keeps the yellow
 - Backgrounds, borders and text are neutral greys in both themes, without

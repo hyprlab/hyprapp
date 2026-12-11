@@ -1,6 +1,6 @@
 ---
 name: design-system
-description: "The Hyprlab Flask UI (from Hyprfeed's 'electric editorial'): Inter only, embedded; one accent (navy #373C5F light / volt yellow #F7DF1E dark by default) spent only on the mark, new markers and active states; sidebar shell; two-pane settings window (rail + section, list-then-section on phones); no frontend framework. Reuse components from docs/DESIGN.md"
+description: "The Hyprlab Flask UI (from Hyprfeed's 'electric editorial'): Inter only, embedded; one accent (slate #555577 light / volt yellow #F7DF1E dark by default) spent only on the mark, new markers and active states; sidebar shell; two-pane settings window (rail + section, list-then-section on phones); no frontend framework. Reuse components from docs/DESIGN.md"
 metadata:
   type: project
 ---
